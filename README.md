@@ -1,5 +1,19 @@
 # MetaEngine GraphQL C# HttpClient
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/graphql-csharp-httpclient) · [.NET tool on NuGet](https://www.nuget.org/packages/MetaEngine.CSharp.GraphQL.HttpClient.Tool) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.CSharp.GraphQL.HttpClient)
+
+## Pinned MetaEngine CLI
+
+For `graphql/csharp-httpclient` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 [![NuGet version](https://img.shields.io/nuget/v/MetaEngine.CSharp.GraphQL.HttpClient.Tool.svg)](https://www.nuget.org/packages/MetaEngine.CSharp.GraphQL.HttpClient.Tool/)
 [![NuGet downloads](https://img.shields.io/nuget/dt/MetaEngine.CSharp.GraphQL.HttpClient.Tool.svg)](https://www.nuget.org/packages/MetaEngine.CSharp.GraphQL.HttpClient.Tool/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
